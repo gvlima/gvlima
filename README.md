@@ -1,7 +1,4 @@
 ## Hello there! 👋
 
-I'm a software engineer with 10+ years of experience. Passionate about algorithms and data structures and enthusiastic about building projects that will make people's lives better.
+I'm a software engineer, entrepreneur and traveler. Passionate about algorithms and data structures and enthusiastic about building projects that  make people's lives better.
 
-- Currently learning: JVM Architecture, Python and Go
-- Working on: Building Java backend applications and Data solutions
-- Goals: Contributing to open source projects
